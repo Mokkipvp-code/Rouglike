@@ -1,0 +1,14 @@
+C:\Users\Student\Desktop\Rouglike\bin\Debug\net9.0\Rouglike.exe
+C:\Users\Student\Desktop\Rouglike\bin\Debug\net9.0\Rouglike.deps.json
+C:\Users\Student\Desktop\Rouglike\bin\Debug\net9.0\Rouglike.runtimeconfig.json
+C:\Users\Student\Desktop\Rouglike\bin\Debug\net9.0\Rouglike.dll
+C:\Users\Student\Desktop\Rouglike\bin\Debug\net9.0\Rouglike.pdb
+C:\Users\Student\Desktop\Rouglike\obj\Debug\net9.0\Rouglike.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\Rouglike\obj\Debug\net9.0\Rouglike.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\Rouglike\obj\Debug\net9.0\Rouglike.AssemblyInfo.cs
+C:\Users\Student\Desktop\Rouglike\obj\Debug\net9.0\Rouglike.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\Rouglike\obj\Debug\net9.0\Rouglike.dll
+C:\Users\Student\Desktop\Rouglike\obj\Debug\net9.0\refint\Rouglike.dll
+C:\Users\Student\Desktop\Rouglike\obj\Debug\net9.0\Rouglike.pdb
+C:\Users\Student\Desktop\Rouglike\obj\Debug\net9.0\Rouglike.genruntimeconfig.cache
+C:\Users\Student\Desktop\Rouglike\obj\Debug\net9.0\ref\Rouglike.dll
